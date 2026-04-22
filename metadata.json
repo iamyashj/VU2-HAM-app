@@ -1,0 +1,6 @@
+{
+  "name": "VU2 HAM Radio",
+  "description": "An adaptive ASOC (Amateur Station Operator's Certificate) mentor for the Indian WPC General Grade exam, featuring high-speed Morse training and advanced radio theory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
